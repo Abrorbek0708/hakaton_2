@@ -1,0 +1,149 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f7f3;
+  color: #333;
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: #2e7d32;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 1000000;
+}
+.brand {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 10px 0;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+.nav a:hover, .nav a.active {
+  background: #1b5e20;
+}
+.counter-card {
+  background: rgba(255,255,255,0.1);
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+.counter-big { font-size: 20px; font-weight: bold; }
+.counter-small { font-size: 12px; }
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Slider (Map) */
+.slider {
+  position: relative;
+  max-width: 600px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+.slides img {
+  width: 600px;
+  height: 350px;
+  object-fit: cover;
+}
+.slider button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.4);
+  border: none;
+  color: white;
+  font-size: 24px;
+  padding: 8px 14px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.slider .prev { left: 10px; }
+.slider .next { right: 10px; }
+
+/* Eko Faktlar */
+.eco-section {
+  margin-top: 40px;
+}
+.eco-title {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #2e7d32;
+  text-align: center;
+}
+.eco-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.eco-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.eco-card:hover {
+  transform: translateY(-5px);
+}
+.eco-card h4 {
+  margin-top: 0;
+  color: #388e3c;
+}
+.eco-card p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Footer */
+.footer-contacts {
+  margin-top: 40px;
+  padding: 20px;
+  background: #2e7d32;
+  color: white;
+  border-radius: 10px;
+}
+.contacts-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.contact-item {
+  flex: 1;
+}
+
+/* Media */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+  .main {
+    padding: 10px;
+  }
+  .slides img {
+    width: 100%;
+    height: 220px;
+  }
+}
